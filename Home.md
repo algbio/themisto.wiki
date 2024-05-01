@@ -29,7 +29,7 @@ make install
 
 ## Compiling Themisto
 
-Before compiling, you should have made a git tag labeled with the version number of the release. This will set the version number printed by Themisto on startup. To maximize binary compatibility, link to zlib and bzip2 statically, and disable architecture-specific optimizations in Roaring:
+Before compiling, you should have attached to the latest commit of the release a git tag labeled with the version number of the release. This will set the version number printed by Themisto on startup. To maximize binary compatibility, link to zlib and bzip2 statically, and disable architecture-specific optimizations in Roaring:
 
 ```
 git clone https://github.com/algbio/Themisto
